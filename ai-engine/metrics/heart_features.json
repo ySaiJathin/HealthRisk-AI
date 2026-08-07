@@ -1,0 +1,23 @@
+[
+    "Age",
+    "Symptom_Count",
+    "Medical_Burden",
+    "Lifestyle_Risk",
+    "Pain_Arms_Jaw_Back",
+    "Chest_Pain",
+    "Fatigue",
+    "Swelling",
+    "Cold_Sweats_Nausea",
+    "Dizziness",
+    "Shortness_of_Breath",
+    "Palpitations",
+    "High_BP",
+    "High_Cholesterol",
+    "Sedentary_Lifestyle",
+    "Chronic_Stress",
+    "Obesity",
+    "Family_History",
+    "Smoking",
+    "Diabetes",
+    "Gender"
+]
