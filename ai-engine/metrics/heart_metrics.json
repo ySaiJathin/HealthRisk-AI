@@ -1,0 +1,13 @@
+{
+    "accuracy": 0.9935,
+    "precision": 0.9942767205608813,
+    "recall": 0.9927142857142857,
+    "f1_score": 0.9934948888412324,
+    "roc_auc": 0.9935,
+    "best_parameters": {
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "n_estimators": 200
+    }
+}
