@@ -42,3 +42,8 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/external/.gitkeep
+
+# Backend local database
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
